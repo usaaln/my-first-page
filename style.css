@@ -31,3 +31,11 @@ button{
 button:hover{
     background-color: #2980b9;
 }
+
+.social a{
+    transition:transform .2s,color .2s;
+}
+.social a:hover{
+    transform:translateY(-3px);
+    color:#ff6b6b;
+}
